@@ -34,16 +34,18 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 * 人性化向导 & 纯净安装 & 卸载彻底
 
 # 安装或卸载
-要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统
+> 要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统
+> 
+> 使用 root 用户输入下面命令安装或卸载
 
-使用 root 用户输入下面命令安装或卸载
+```
+bash <(curl -s -L https://233v2.com/v2.sh)
+```
 
-`bash <(curl -s -L https://233v2.com/v2.sh)`
-
-
-**
-
-如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
-ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
-centos 系统安装 Curl 方法: yum update -y && yum install curl -y
-安装好 curl 之后就能安装脚本了
+> 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
+> 
+> ubuntu/debian 系统安装 Curl 方法: `apt-get update -y && apt-get install curl -y`
+> 
+> centos 系统安装 Curl 方法: `yum update -y && yum install curl -y`
+> 
+> 安装好 curl 之后就能安装脚本了
