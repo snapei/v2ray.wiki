@@ -42,7 +42,7 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 bash <(curl -s -L https://233v2.com/v2.sh)
 ```
 
-> 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
+> 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl 
 > 
 > ubuntu/debian 系统安装 Curl 方法: `apt-get update -y && apt-get install curl -y`
 > 
