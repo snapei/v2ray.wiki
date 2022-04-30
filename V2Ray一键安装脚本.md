@@ -6,6 +6,24 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 不过我想，像我这种小小白萌新，更需要的是一个好用的一键安装脚本……
 所以，此脚本是为了方便像我这种小小白萌新更加容易去使用 V2Ray，配置 V2Ray。希望对你有帮助 ^_^
 
+# 安装或卸载
+ 
+> 要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统
+> 使用 root 用户输入下面命令安装或卸载
+
+
+```
+bash <(curl -s -L https://233v2.com/v2.sh)
+```
+
+> 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl 
+> 
+> ubuntu/debian 系统安装 Curl 方法: `apt-get update -y && apt-get install curl -y`
+> 
+> centos 系统安装 Curl 方法: `yum update -y && yum install curl -y`
+> 
+> 安装好 curl 之后就能安装脚本了
+
 # 友情提示
  脚本是开源的，开源地址：https://github.com/snapei/v2ray
 
@@ -34,20 +52,4 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 * 一键 查看运行状态 / 查看配置信息 / 启动 / 停止 / 重启 / 更新 / 卸载 / 等等…
 * 人性化向导 & 纯净安装 & 卸载彻底
 
-# 安装或卸载
- 
-> 要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统
-> 使用 root 用户输入下面命令安装或卸载
 
-
-```
-bash <(curl -s -L https://233v2.com/v2.sh)
-```
-
-> 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl 
-> 
-> ubuntu/debian 系统安装 Curl 方法: `apt-get update -y && apt-get install curl -y`
-> 
-> centos 系统安装 Curl 方法: `yum update -y && yum install curl -y`
-> 
-> 安装好 curl 之后就能安装脚本了
