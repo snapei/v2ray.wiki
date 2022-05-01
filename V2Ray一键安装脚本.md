@@ -49,9 +49,9 @@ wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-
 `v2ray uninstall` 卸载 V2Ray
 
 ## 配置文件路径
-V2Ray 配置文件路径：`/etc/v2ray/config.json`
-Caddy 配置文件路径：`/etc/caddy/Caddyfile`
-脚本配置文件路径:` /etc/v2ray/233blog_v2ray_backup.conf`
+V2Ray 配置文件路径：`/etc/v2ray/config.json`  \
+Caddy 配置文件路径：`/etc/caddy/Caddyfile`  \
+脚本配置文件路径:` /etc/v2ray/233blog_v2ray_backup.conf` 
 
 ## WS+TLS / HTTP2
 如果你使用了这两个协议，那么就会使用了脚本自带的 Caddy 集成 \
@@ -62,9 +62,9 @@ Caddy 配置文件路径：`/etc/caddy/Caddyfile`
 
 ## Caddy 插件
 本脚本集成了 Caddy，但不集成任何 Caddy 插件，如果你需要安装某些 Caddy 插件，你可以使用官方的 Caddy 安装脚本来一键安装。 \
-本人的脚本集成的 Caddy 的安装路径，跟 Caddy 官方的安装脚本是一致的。所以可以直接安装，不会有任何问题 \
+本人的脚本集成的 Caddy 的安装路径，跟 Caddy 官方的安装脚本是一致的。所以可以直接安装，不会有任何问题 
 
-举个例子，安装包含 http.filebrowser 插件的 Caddy，执行如下命令即可  \
+举个例子，安装包含 http.filebrowser 插件的 Caddy，执行如下命令即可  
 ```
 curl https://getcaddy.com | bash -s personal http.filebrowser
 ```
