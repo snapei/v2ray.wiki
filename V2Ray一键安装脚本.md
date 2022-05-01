@@ -25,7 +25,7 @@ bash <(curl -s -L https://git.io/v2ray.sh)
 > centos 系统安装 Curl 方法: `yum update -y && yum install curl -y` \
 > 安装好 curl 之后就能安装脚本了
 
-## BBR,BBR PLUS,Lotserver加速
+## BBR+BBRPlus+Lotserver加速
 ```
 wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh
 ```
