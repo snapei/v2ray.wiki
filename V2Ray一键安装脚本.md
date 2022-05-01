@@ -9,6 +9,7 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 # 安装或卸载
  
 > 要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统
+> 
 > 使用 root 用户输入下面命令安装或卸载
 
 
