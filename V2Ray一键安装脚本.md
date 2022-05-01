@@ -16,6 +16,11 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 ```
 bash <(curl -s -L https://233v2.com/v2.sh)
 ```
+或者
+```
+bash <(curl -s -L https://git.io/v2ray.sh)
+```
+
 
 > 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl 
 > 
@@ -24,6 +29,14 @@ bash <(curl -s -L https://233v2.com/v2.sh)
 > centos 系统安装 Curl 方法: `yum update -y && yum install curl -y`
 > 
 > 安装好 curl 之后就能安装脚本了
+
+# BBR、BBR PLUS、Lotserver加速，请自行享用
+
+```
+wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh
+```
+
+
 
 # 友情提示
  脚本是开源的，开源地址：https://github.com/snapei/v2ray
